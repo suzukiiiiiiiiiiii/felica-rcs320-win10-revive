@@ -1,0 +1,16 @@
+# Proprietary Sony binaries & unpacked driver/DLL files
+NFCPortWithDriver.exe
+extracted/
+
+# External station code dataset (download via README instructions)
+StationCode.csv
+
+# Local logs & article drafts
+install_driver.log
+qiita_draft*.md
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
